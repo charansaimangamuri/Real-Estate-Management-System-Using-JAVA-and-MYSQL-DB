@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/realestatemanagementsystem/RealEstateManagementSystem.java</file>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/com/realestate/models/Property.java</file>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/com/realestate/utils/DatabaseConnection.java</file>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/com/realestate/dao/PropertyDao.java</file>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/com/realestate/models/User.java</file>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/com/realestate/dao/UserDao.java</file>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/com/realestate/services/UserService.java</file>
+            <file>file:/C:/Users/CHARAN%20SAI/Documents/NetBeansProjects/RealEstateManagementSystem/src/com/realestate/services/PropertyService.java</file>
+        </group>
+    </open-files>
+</project-private>
